@@ -7,12 +7,12 @@ namespace LeetCodeSolution.Random
         public string Convert(string s, int numRows)
         {
             int currentRow = 0;
-            int direction = 1;
-            StringBuilder[] rows = new StringBuilder[numRows];
+            int direction = 1;           
             if (numRows == 1 || numRows >= s.Length)
                 return s;
+            StringBuilder[] rows = new StringBuilder[numRows];
 
-            for(int i = 0; i< numRows; i++)
+            for (int i = 0; i< numRows; i++)
             {
                 rows[i] = new StringBuilder();
             }
