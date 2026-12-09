@@ -1,6 +1,6 @@
 ﻿namespace LeetCodeSolution.Random
 {
-    public class _6
+    public class _66
     {
         public int[] PlusOne(int[] digits)
         {
