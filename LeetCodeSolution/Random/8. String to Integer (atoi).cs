@@ -35,10 +35,14 @@
                     return sign == 1 ? int.MaxValue : int.MinValue;
                 }
 
+                if (sign == -1 && result < int.MaxValue / 10 && digit == 8)
+                {
+                    return int.MinValue;
+                }
                 result = result * 10 + digit;
                 i++;
             }
-            return result;
+            return result * sign;
         }
         
     } 
