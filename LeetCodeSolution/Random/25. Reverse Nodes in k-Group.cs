@@ -25,7 +25,6 @@ namespace LeetCodeSolution.Random
                     break;
 
                 ListNode groupNext = kth.next;
-
                 ListNode prevNode = groupNext;
                 ListNode current = prev.next;
 
@@ -34,7 +33,6 @@ namespace LeetCodeSolution.Random
                     ListNode temp = current.next;
 
                     current.next = prevNode;
-
                     prevNode = current;
                     current = temp;
                 }
@@ -47,6 +45,8 @@ namespace LeetCodeSolution.Random
 
             return dummy.next;
         }
-        }
+        
     }
+
 }
+
